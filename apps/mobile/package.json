@@ -1,0 +1,29 @@
+{
+  "name": "mobile",
+  "version": "0.1.0",
+  "private": true,
+  "main": "expo/AppEntry",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios"
+  },
+  "dependencies": {
+    "@expo/vector-icons": "^15.0.2",
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "expo": "^58.1.1",
+    "expo-blur": "~58.0.6",
+    "expo-linear-gradient": "~58.0.4",
+    "expo-status-bar": "*",
+    "react": "^19.3.0",
+    "react-dom": "19.3.0",
+    "react-native": "*",
+    "react-native-safe-area-context": "~5.11.1",
+    "react-native-web": "^0.21.4"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "*",
+    "typescript": "^6.0.3"
+  }
+}

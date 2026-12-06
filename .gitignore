@@ -1,0 +1,65 @@
+node_modules/
+.pnpm-store/
+.next/
+.expo/
+dist/
+build/
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+coverage/
+*.log
+
+# Local Python environments and temporary training files
+.venv-*/
+.training_tmp/
+__pycache__/
+*.py[cod]
+
+# Local backups
+backups/
+
+# Large local market datasets (retain locally)
+data/market-intelligence/source-datasets/mandi-india-daily-prices-2001-2026/data/mandi_daily_by_year/mandi_daily_2024.parquet
+data/market-intelligence/source-datasets/mandi-india-daily-prices-2001-2026/data/mandi_daily_by_year/mandi_daily_2025.parquet
+
+# Generated outputs and model artifacts
+*.log
+.DS_Store
+
+# Local historical mandi datasets
+data/market-intelligence/source-datasets/mandi-india-daily-prices-2001-2026/data/mandi_daily_by_year/*.parquet
+
+# Editor and application backup files
+*.backup
+*.backup-*
+*.backup_*
+*.before_*
+*.before-*
+.backups/
+
+# Temporary Metro files
+.metro-health-check-*
+
+# TypeScript generated build metadata
+*.tsbuildinfo
+
+# Local archives and packaged builds
+apps/mobile.zip
+
+# Generated market intelligence data and runtime outputs
+data/market-intelligence/
+
+# All timestamped and legacy backup files
+*.backup*
+*.before*
+*.bak
+*.bak.*
+
+# Accidental empty file
+....
+package-lock.json

@@ -1,0 +1,13 @@
+{
+  "name": "krushik-ai",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@10.0.0",
+  "scripts": {
+    "dev:mobile": "pnpm --filter mobile start",
+    "dev:web": "pnpm --filter web dev",
+    "dev:api": "pnpm --filter api start:dev",
+    "dev:ai": "cd services/ai-assistant && python -m uvicorn app.main:app --reload --port 8000",
+    "dev": "pnpm --parallel dev:web dev:api"
+  }
+}
